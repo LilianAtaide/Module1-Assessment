@@ -280,15 +280,110 @@ tbody tr:hover{
     border-radius:12px;
 }
 
-article img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 8px;
+.transport-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-top:15px;
 }
 
+.transport-intro{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.transport-intro h2{
+    color:#2e8b57;
+    margin-bottom:20px;
+}
+
+.transport-intro p{
+    line-height:1.7;
+}
+
+.transport-options{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.transport-card{
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+}
+
+.transport-card:hover{
+    transform:translateY(-8px);
+}
+
+.transport-card h3{
+    color:#2e8b57;
+    margin-bottom:15px;
+}
+
+.transport-card p{
+    line-height:1.6;
+}
+
+.transport-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+
+.map-section{
+    width:90%;
+    max-width:1000px;
+    margin:60px auto;
+    text-align:center;
+}
+
+.map-section iframe{
+    width:100%;
+    height:450px;
+    border:none;
+    border-radius:12px;
+}
+
+.transport-button{
+    text-align:center;
+    margin:40px 0 60px;
+}
+
+.transport-button a{
+    display:inline-block;
+    background:#2e8b57;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:6px;
+    font-weight:bold;
+    transition:background-color .3s ease;
+}
+
+.transport-button a:hover{
+    background:#1f5f3b;
+}
+
+@media (max-width:768px){
+
+    .transport-options{
+        grid-template-columns:1fr;
+    }
+
+}
 #contact{
     text-align:center;
 }
@@ -303,9 +398,15 @@ a:hover{
 }
 
 
-footer{
-    background:#1f5f3b;
-    color:white;
-    text-align:center;
-    padding:20px;
+footer {
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95rem;
 }
