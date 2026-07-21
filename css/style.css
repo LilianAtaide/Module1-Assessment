@@ -24,6 +24,14 @@
     color: #ffd700;
 }
 
+.page-banner{
+background:linear-gradient(#2e8b57,#48a868);
+color:white;
+text-align:center;
+padding:60px;
+margin-bottom:40px;
+}
+
 nav {
     background-color: #1f5f3b;
     padding: 15px 0;
@@ -56,7 +64,7 @@ nav {
 
 body{
     font-family: Arial, Helvetica, sans-serif;
-    background:#f4f7f6;
+   background:#f5f7f6;
     margin:0;
     color:#333;
     line-height:1.6;
@@ -154,18 +162,14 @@ main {
 }
 
 .attractions{
-    width:90%;
-    max-width:1100px;
-    margin:50px auto;
-
     display:flex;
+    justify-content:space-evenly;
+    align-items:stretch;
+    gap:35px;
     flex-wrap:wrap;
-    justify-content:center;
-    gap:30px;
-}
-
-#attraction{
-    margin-top:50px;
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
 }
 
 table{
@@ -203,43 +207,59 @@ tbody tr:hover{
 
 .attractions article{
     background:white;
-    width:320px;
-    padding:20px;
+    width:350px;
+    text-align: center;
     border-radius:12px;
-    box-shadow:0 4px 12px rgba(0,0,0,.15);
-    text-align:center;
-
-    transition:transform .3s ease, box-shadow .3s ease;
+    overflow:hidden;
+    box-shadow:0 6px 15px rgba(0,0,0,.12);
+    transition:.3s;
 }
 
 .attractions article:hover{
     transform:translateY(-8px);
-    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
 }
 .attractions img{
     width:100%;
-    height:220px;
+    height:230px;
     object-fit:cover;
-    border-radius:8px;
-    margin:15px 0;
 }
+
 .attractions h3{
     color:#2e8b57;
-    margin-bottom:10px;
+    text-align:center;
+    margin:20px 0 10px;
 }
+
 .attractions p{
-    line-height:1.6;
-}
+    padding:0 20px 25px;
+    text-align:center;
+  }
 
 @media(max-width:768px){
 
 .attractions{
-    flex-direction:column;
+    flex-direction:colums;
     align-items:center;
 }
 
 .attractions article{
     width:90%;
+}
+
+.attractions article a {
+    display: inline-block;
+    background-color: #2e8b57;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.attractions article a:hover {
+    background-color: #1f5f3b;
 }
 }
 
