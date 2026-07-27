@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,15 +10,17 @@
 </head>
 
 <body>
+    <!-- Header with site branding and navigation -->
     <header>
-    <div class="banner">
-        <div class="logo">
-            <span class="discover">Discover</span>
-            <span class="sandyford">Sandyford</span>
-        </div>
+        <div class="banner">
+            <div class="logo">
+                <span class="discover">Discover</span>
+                <span class="sandyford">Sandyford</span>
+            </div>
 
-        <p>Welcome to Sandyford – Explore the best attractions, transport links, and local community.</p>
-    </div>
+            <p>Welcome to Sandyford – Explore the best attractions, transport links, and local community.</p>
+        </div>
+        <!-- Main navigation menu -->
         <nav>
             <ul class="main-nav">
                 <li><a href="index.html">Home</a></li>
@@ -29,13 +32,16 @@
     </header>
 
     <main>
+        <!-- Hero welcome section -->
         <section id="about" class="hero">
             <h2>Welcome to Sandyford</h2>
-            <p>Sandyford is one of Dublin's fastest-growing suburbs, offering a unique mix of business, shopping, parks and outdoor recreation.</p>
+            <p>Sandyford is one of Dublin's fastest-growing suburbs, offering a unique mix of business, shopping, parks
+                and outdoor recreation.</p>
             <p>Browse our website to discover attractions, transport links and useful visitor information.</p>
             <a href="attractions.html" class="hero-button">Explore Attractions</a>
         </section>
 
+        <!-- Featured links to main website pages -->
         <section class="features">
             <article class="feature-card">
                 <h3>🏞️ Attractions</h3>
@@ -51,77 +57,89 @@
 
             <article class="feature-card">
                 <h3>📧 Contact</h3>
-                 <p>Have a question? We'd love to hear from you.</p>
+                <p>Have a question? We'd love to hear from you.</p>
                 <a href="contact.html">Contact Us</a>
             </article>
         </section>
 
+        <!-- Attractions table with local highlights -->
         <section id="attraction">
             <h2>Attractions</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Attraction</th>
-                        <th>Description</th>
-                        <th>Location</th>
-                    </tr>
-                 </thead>
-                <tbody>
-                    <tr>
-                        <td>Sandyford Village</td>
-                        <td>A charming village with local shops and cafes.</td>
-                        <td>Central Sandyford</td>
-                    </tr>
-                    <tr>
-                        <td>The Greenway</td>
-                        <td>A scenic walking and cycling path connecting various parks.</td>
-                        <td>Along the River Dargle</td>
-                    </tr>
-                    <tr>
-                        <td>Local Parks</td>
-                        <td>Beautiful green spaces ideal for picnics and relaxation</td>
-                        <td>Various locations</td>
-                    </tr>
-                    <tr>
-                        <td>Ticknock Forest</td>
-                        <td>Often called Ticknock wood. A recreation area in the Dublin Mountains, and it’s one of the closest “proper hikes”</td>
-                        <td>southwest of Sandyford</td>
-                    </tr>
-                </tbody>
-            </table>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Attraction</th>
+                            <th>Description</th>
+                            <th>Location</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Sandyford Village</td>
+                            <td>A charming village with local shops and cafes.</td>
+                            <td>Central Sandyford</td>
+                        </tr>
+
+                        <tr>
+                            <td>The Greenway</td>
+                            <td>A scenic walking and cycling path connecting various parks.</td>
+                            <td>Along the River Dargle</td>
+                        </tr>
+
+                        <tr>
+                            <td>Local Parks</td>
+                            <td>Beautiful green spaces ideal for picnics and relaxation</td>
+                            <td>Various locations</td>
+                        </tr>
+
+                        <tr>
+                            <td>Ticknock Forest</td>
+                            <td>Often called Ticknock Wood. A recreation area in the Dublin Mountains.</td>
+                            <td>Southwest of Sandyford</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
         </section>
 
+        <!-- Public transport overview -->
         <section id="transport">
             <h2>Transport Links</h2>
-            <p>Sandyford is well connected by the Luas tram system and several bus routes. For daily commuting, you can combine Luas, bus, and car depending on where your workplace is.</p>
+            <p>Sandyford is well connected by the Luas tram system and several bus routes. For daily commuting, you can
+                combine Luas, bus, and car depending on where your workplace is.</p>
         </section>
 
+        <!-- Responsive YouTube video embed -->
         <section id="video">
             <h2>Explore Sandyford</h2>
             <p>Watch this video to discover more about Sandyford and the surrounding Dublin area.</p>
             <div class="video-container">
-                <iframe
-                    src="https://www.youtube.com/embed/rmQnfORPeh4?autoplay=1&mute=1"
-                    title="Discover Sandyford"
+                <iframe src="https://www.youtube.com/embed/rmQnfORPeh4" title="Discover Sandyford video"
                     allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowfullscreen>
                 </iframe>
             </div>
         </section>
 
+        <!-- Contact details and email link -->
         <section id="contact">
             <h2>Contact Us</h2>
             <p>
                 Email:
-                <a href="mailto:info@discoversandyford.com">
+                <a href="mailto:info@discoversandyford.com">info@discoversandyford.com</a>
                 info@discoversandyford.com
-                </a>
-                </p>
+            </p>
         </section>
     </main>
 
+    <!-- Site footer -->
     <footer>
         <p>&copy; 2026 Discover Sandyford. All rights reserved.</p>
     </footer>
 </body>
+
 </html>
